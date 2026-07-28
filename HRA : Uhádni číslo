@@ -1,0 +1,16 @@
+#uhadni cislo
+import random
+ran_cislo = random.randint (1,100)
+print("uhadni cislo")
+while True:
+    
+    tip = int(input("tip:"))
+
+    if ran_cislo < tip:
+        print("cislo je mensi")
+    elif ran_cislo > tip:
+        print("cislo je vetsi")
+    else:
+        print("uhadl si to")
+        break
+    
