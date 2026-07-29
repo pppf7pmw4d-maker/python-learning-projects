@@ -1,0 +1,11 @@
+print("Kostka")
+
+import random
+#nekonečná smyčka
+while True:
+
+    rand_cislo = random.randint(1, 6)
+#čeká na napsani cehokoli v nasem pripade mackame enter
+    input("Stiskni Enter pro hod kostkou.")
+
+    print("Padlo ti:", rand_cislo)
