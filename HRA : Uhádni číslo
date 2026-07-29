@@ -1,15 +1,20 @@
 #hra hádej číslo
 #import random - importuje knihovnu random, která umožňuje generovat náhodná čísla
 import random
+
 #vytvoření promněné ran_cislo, která obsahuje náhodné číslo od 1 do 100 
 #randint - random integral, generuje náhodné celé číslo v zadaném rozsahu
 ran_cislo = random.randint (1,100)
+
 #napíše hráči aby hádal číslo od 1 do 100
 print("Hádej číslo od 1 do 100")
-#nekonečná smyčka while, která se opakuje dokud hráč neuhádne číslo
+
+pokusy = 0 
+#neonečná smyčka while, která se opakuje dokud hráč neuhádne číslo
 while True:
     #promněná tip, která obsahuje číslo zadané hráčem ve formatu integer (celé číslo)
     tip = int(input("Tip:"))
+    pokusy += 1
 #když ran_cislo je menší než tip, vypíše se "Číslo je menší než" a tip(ta promněná kterou hráč zadal)
     if ran_cislo < tip:
         print("Číslo je menší než", tip)
@@ -17,6 +22,7 @@ while True:
         print("Číslo je větší než", tip)
     else:
         print("Uhádl jsi to!")
+        print("Počet pokusů:", pokusy)
         break
     #break - ukončí smyčku while, když hráč uhodne číslo 
     #pokud hrac neuhadne číslo, smyčka se opakuje a hráč dostane další šanci hádat, protože break je napsáno pod else, takže se spustí jen když hráč uhodne číslo
