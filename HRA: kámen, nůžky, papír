@@ -1,0 +1,17 @@
+import random
+
+print("HRA: kámen, nůžky, papír")
+
+pc = random.choice(["kámen", "nůžky", "papír"])
+host = input("Zadejte: kámen, nůžky nebo papír: ")
+
+print("Počítač zvolil:", pc)
+print("Vybrali jste:", host)
+
+if pc == host:
+    print("Remíza")
+#všechny kombinace, kdy počítač vyhrává    
+elif (pc == "kámen" and host == "nůžky") or (pc == "nůžky" and host == "papír") or (pc == "papír" and host =="kámen"):
+    print("prohrál jsi")
+else:
+    print("vyhrál jsi")
