@@ -5,6 +5,14 @@ print("HRA: kámen, nůžky, papír")
 pc = random.choice(["kámen", "nůžky", "papír"])
 host = input("Zadejte: kámen, nůžky nebo papír: ")
 
+while True:
+
+    if host not in ["kámen", "nůžky", "papír"]:
+        print("Neplatná volba. Zadejte prosím kámen, nůžky nebo papír.")
+        host = input("Zadejte: kámen, nůžky nebo papír: ")
+    else:
+        break
+
 print("Počítač zvolil:", pc)
 print("Vybrali jste:", host)
 
