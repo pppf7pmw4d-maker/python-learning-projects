@@ -1,0 +1,19 @@
+from machine import Pin, ADC, PWM
+from time import sleep
+
+# potenciometr
+pot = ADC(Pin(34))
+pot.atten(ADC.ATTN_11DB)  # rozsah cca 0-3.3V
+
+# LED přes PWM
+led = PWM(Pin(32), freq=1000)
+
+while True:
+    hodnota = pot.read()          # 0-4095
+    jas = hodnota // 4            # převede na 0-1023
+
+    led.duty(jas)
+
+    print("Potenciometr:", hodnota, "Jas:", jas)
+
+    sleep(0.1)
