@@ -1,0 +1,40 @@
+
+print("ovládání robota")
+print("příkazy: dopředu, dozadu, doleva, doprava, stav, konec")
+
+
+x = 0
+y = 0   
+
+
+while True:
+
+    prikaz = input("Zadejte příkaz: ")
+
+  
+
+    if prikaz == "dopředu":
+        y += 1
+        print("Robot se posunul dopředu o 1 jednotku.")
+
+    elif prikaz == "dozadu":
+        y -= 1
+        print("Robot se posunul dozadu o 1 jednotku.")
+
+    elif prikaz == "doleva":
+        x -= 1
+        print("Robot se posunul doleva o 1 jednotku.")  
+
+    elif prikaz == "doprava":
+        x += 1
+        print("Robot se posunul doprava o 1 jednotku.")
+
+    elif prikaz == "stav":
+        print("Souřadnice robota: x=", x, "y=", y)
+
+    elif prikaz == "konec":
+        print("Konec programu.")
+        break
+
+    else:
+        print("Neplatný příkaz. Zadejte platný příkaz.")
